@@ -14,7 +14,7 @@ This one is a digital marketing home page which is created using HTML & CSS. Thi
 ![Project 4](thumbnail.png)
 ## __This is fourth Project of Html & CSS_
 
-A HTML, CSS Project. Made with ♥ by Satyam Jaysawal. There will be 1 pages in the website (HomePage). In this project we gonna learn how we can create a website using simple HTML, CSS. The main purpose of the project is to get more used to with HTML, CSS. Later on, in this project, we gonna learn how we can deploy this site using Netlify. Also, we gonna learn the process from the zero to end and make the website ready for live production.
+A HTML, CSS Project. Made with ♥ by shivam jaiswal. There will be 1 pages in the website (HomePage). In this project we gonna learn how we can create a website using simple HTML, CSS. The main purpose of the project is to get more used to with HTML, CSS. Later on, in this project, we gonna learn how we can deploy this site using Netlify. Also, we gonna learn the process from the zero to end and make the website ready for live production.
 
 [![Build Status](https://travis-ci.org/joemccann/dillinger.svg?branch=master)]()
 ## 🛠 Skills
@@ -54,8 +54,8 @@ Just open your favorite code editor and follow along with the---
 The project is for the people who wanna get more skilled in HTML & CSS.
 Source code is available on my Git hub link
 
-[![image](https://user-images.githubusercontent.com/108862706/184493986-7bdd92e4-e060-4736-9365-f5e25448090c.png)](https://github.com/satyamjaysawal/HTML-CSS-PROJECT-4)
-🔗[Source code](https://github.com/satyamjaysawal)(https://github.com/satyamjaysawal/HTML-CSS-PROJECT-4)
+[![image](https://user-images.githubusercontent.com/108862706/184493986-7bdd92e4-e060-4736-9365-f5e25448090c.png)](https://github.com/shivamjaiswal/HTML-CSS-PROJECT-4)
+🔗[Source code](https://github.com/shivamjaiswal)(https://github.com/shivamjaiswal/HTML-CSS-PROJECT-4)
 
 ## 🚀 Deployed Link : _Netlify_
 [![image](https://user-images.githubusercontent.com/108862706/184974666-250f6d16-200e-44c5-96cd-6e90a53b9f9c.png)](https://html-css-p4.netlify.app/)
@@ -68,14 +68,14 @@ Source code is available on my Git hub link
 If you have any feedback, please reach out to us at ...
 
 
-[![image](https://user-images.githubusercontent.com/108862706/184496334-c8721697-0e31-437d-892e-088746ef47fe.png)](https://twitter.com/s_jaysawal?t=zbTR9vw_U8lRNNDXL1rW4A&s=08)  
-🔘[Twitter id ](https://twitter.com/s_jaysawal?t=zbTR9vw_U8lRNNDXL1rW4A&s=08)
+[![image](https://user-images.githubusercontent.com/108862706/184496334-c8721697-0e31-437d-892e-088746ef47fe.png)](https://twitter.com/s_jaiswal?t=zbTR9vw_U8lRNNDXL1rW4A&s=08)  
+🔘[Twitter id ](https://twitter.com/s_jaiswal?t=zbTR9vw_U8lRNNDXL1rW4A&s=08)
 
-[![image](https://user-images.githubusercontent.com/108862706/184945711-9a46a212-402b-4d05-aaf7-cf4706946850.png)](https://www.linkedin.com/in/satyam-jaysawal-9b58b7238)  
-🔘[linkedin profile](https://www.linkedin.com/in/satyam-jaysawal-9b58b7238)
+[![image](https://user-images.githubusercontent.com/108862706/184945711-9a46a212-402b-4d05-aaf7-cf4706946850.png)](https://www.linkedin.com/in/shivam-jaiswal-9b58b7238)  
+🔘[linkedin profile](https://www.linkedin.com/in/shivam-jaiswal-9b58b7238)
 
 ## 🚀 About Me
-I'm a Satyam Jaysawal and i am aspiring to be a Full Stack Web Developer.
+I'm a shivam jaiswal and i am aspiring to be a Full Stack Web Developer.
 
 📧[sjrecm9258@gmail.com](sjrecm9258@gmail.com)
 

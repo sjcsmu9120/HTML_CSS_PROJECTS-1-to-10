@@ -471,7 +471,7 @@
             </div>
 
             <div class="content">
-                <h1 class="name">Satyam Jaysawal</h1>
+                <h1 class="name">shivam jaiswal</h1>
                 <p class="title">AI Developer | Full Stack Developer</p>
                 <p class="tagline">Building intelligent systems and scalable apps in a universe of code and creativity.</p>
                 
